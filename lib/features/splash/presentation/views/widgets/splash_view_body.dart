@@ -9,7 +9,12 @@ class SplashViewBody extends StatelessWidget {
     return Column(
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [Image.asset(AppAssets.logo)],
+      children: [
+        Image.asset(AppAssets.logo),
+
+        const SizedBox(height: 4),
+        Text('Read Free Books', textAlign: TextAlign.center),
+      ],
     );
   }
 }
